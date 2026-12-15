@@ -1,4 +1,4 @@
-# Transkripsi Rekaman Rapat KKN dengan faster-whisper
+# Transkripsi Rekaman dengan faster-whisper
 
 Percobaan sederhana untuk mengubah rekaman suara rapat KKN menjadi teks secara otomatis (speech-to-text) memakai model **Whisper** melalui library **faster-whisper**, dijalankan di **Kaggle Notebook** dengan GPU.
 
